@@ -1,0 +1,46 @@
+# Railway.app Deployment Guide
+
+## Current Step: Select Deployment Method
+
+✅ Click on: "GitHub Repository"
+
+## Next Steps:
+
+### Step 1: Select Repository
+- Find and select "portfolio-backend"
+- Click "Deploy Now"
+
+### Step 2: Wait for Auto-Deploy
+Railway will automatically:
+- Detect Node.js
+- Run npm install
+- Start the server
+
+### Step 3: Add Environment Variables
+1. Click on your deployed service
+2. Go to "Variables" tab
+3. Click "New Variable"
+4. Add these 3 variables:
+
+EMAIL_USER = muhammadabid5067hg@gmail.com
+EMAIL_PASS = [Your 16-char Gmail App Password]
+PORT = 3000
+
+### Step 4: Generate Domain
+1. Go to "Settings" tab
+2. Scroll to "Networking" section
+3. Click "Generate Domain"
+4. Copy your URL: https://xxxxx.up.railway.app
+
+### Step 5: Update Frontend
+Update js/main.js with your Railway URL:
+'https://your-app.up.railway.app/api/contact'
+
+## Free Tier:
+- $5 credit monthly
+- ~500 hours/month
+- No card required
+- Perfect for portfolio backend!
+
+## Your Backend URL Format:
+https://portfolio-backend-production-xxxx.up.railway.app

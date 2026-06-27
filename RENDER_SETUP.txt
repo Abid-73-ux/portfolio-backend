@@ -1,0 +1,45 @@
+# Render Deployment - Step by Step
+
+## Current Step: Choose Service Type
+
+✅ Click on: "Web Service"
+(Description: Dynamic web app. Ideal for full-stack apps, API servers, and mobile backends)
+
+## Next Steps After Clicking "Web Service":
+
+### Step 1: Connect Repository
+- Connect your GitHub account (if not already connected)
+- Find "portfolio-backend" repository
+- Click "Connect"
+
+### Step 2: Configure Service
+
+Fill these fields:
+
+Name: portfolio-backend
+Region: Frankfurt (EU Central)
+Branch: main
+Root Directory: (leave blank)
+Runtime: Node
+Build Command: npm install
+Start Command: npm start
+Instance Type: Free
+
+### Step 3: Environment Variables
+
+Add these 3 variables:
+
+1. EMAIL_USER = muhammadabid5067hg@gmail.com
+2. EMAIL_PASS = [Your Gmail App Password - 16 characters]
+3. PORT = 3000
+
+### Step 4: Deploy
+Click "Create Web Service"
+
+Wait 2-3 minutes for deployment to complete.
+
+You'll get a URL like:
+https://portfolio-backend-xxxx.onrender.com
+
+### Step 5: Update Frontend
+Once deployed, update js/main.js with your Render URL.

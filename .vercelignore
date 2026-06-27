@@ -1,0 +1,10 @@
+node_modules
+.env
+*.log
+.DS_Store
+README.md
+DEPLOYMENT_GUIDE.md
+QUICK_DEPLOY.md
+DEPLOY_COMMANDS.txt
+RAILWAY_SETUP.txt
+RENDER_SETUP.txt
