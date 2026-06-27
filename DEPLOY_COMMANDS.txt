@@ -1,0 +1,27 @@
+# Portfolio Backend - Git Commands for Deployment
+
+## Step 1: Configure Git (if first time)
+git config --global user.email "muhammadabid5067hg@gmail.com"
+git config --global user.name "Muhammad Abid"
+
+## Step 2: Initialize and Push to GitHub
+cd "d:\Abid portfolio\backend"
+git init
+git add .
+git commit -m "Initial commit - Portfolio contact form backend"
+git branch -M main
+git remote add origin https://github.com/Abid-73-ux/portfolio-backend.git
+git push -u origin main
+
+## Step 3: If repository already exists on GitHub
+# Just create new repo named "portfolio-backend" on GitHub first
+# Then run above commands
+
+## GitHub Repository URL:
+https://github.com/Abid-73-ux/portfolio-backend
+
+## After Pushing to GitHub:
+1. Go to Render.com
+2. New + → Web Service
+3. Connect GitHub repo: portfolio-backend
+4. Deploy!
